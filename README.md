@@ -13,6 +13,7 @@ Most of this is client work or an ongoing university project, so the code is pri
 
 ## Public repositories
 
+- [Untangle](https://github.com/borasozer/uat-untangled): winner of Pfizer's AI Studio challenge "UAT Untangled" (solo entry, November 2026). Triage for user acceptance testing feedback: testers write reports in their own words, Claude analyses each one three times to give a confidence figure, and a UAT manager decides every suggestion before a ticket is created. Next.js, TypeScript, Supabase and the Claude API, on Vercel. [Live demo](https://uat-untangled.vercel.app) · [video walkthrough](https://youtu.be/jbAACIenUBQ)
 - [Early detection of Alzheimer's disease](https://github.com/borasozer/alzheimer-early-detection-ml): ML pipeline in Python and scikit-learn on a synthetic dataset of 2,150 patients (SMOTE, 5-fold stratified GridSearchCV). The tuned Decision Tree reached 95.1% accuracy and 0.949 ROC AUC.
 - [CookShare](https://github.com/borasozer/MyAndroidApp): Android recipe-sharing app in Java (MVVM, Retrofit, Supabase, Firebase Auth).
 - [Student enrolment scheduler](https://github.com/borasozer/enrol-scheduler): Round Robin, Priority and multi-level feedback queue scheduling for student enrolment requests, in Java with Maven.
@@ -20,7 +21,7 @@ Most of this is client work or an ongoing university project, so the code is pri
 ## Tech
 
 - **Languages:** Python, TypeScript, JavaScript, Java, SQL, Swift
-- **Web and cloud:** React, Next.js, Node.js, Hono, Cloudflare Workers, D1 and R2, Supabase (PostgreSQL)
+- **Web and cloud:** React, Next.js, Node.js, Hono, Cloudflare Workers, D1 and R2, Vercel, Supabase (PostgreSQL)
 - **AI and data:** scikit-learn, pandas, NumPy, LLM APIs (Claude, OpenAI, Groq, Gemini)
 - **Tools:** Git, GitHub Actions, Vitest, JUnit, Maven
 
